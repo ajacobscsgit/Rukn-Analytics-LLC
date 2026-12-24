@@ -15,7 +15,7 @@ official corporate website.
 
 - HTML5
 - CSS3
-- JavaScript
+- JavaScri
 - Git / GitHub
 - GitHub Pages
 

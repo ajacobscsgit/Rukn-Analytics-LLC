@@ -1,0 +1,490 @@
+
+/* =================================
+   RUKN ANALYTICS
+   COMPONENT LIBRARY
+================================= */
+
+.container {
+    width: min(1200px, 90%);
+    margin: 0 auto;
+}
+
+.section-padding {
+    padding: 100px 0;
+}
+
+.eyebrow {
+    display: inline-block;
+    color: var(--color-emerald);
+    font-family: var(--font-data);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+h1, h2, h3 {
+    line-height: 1.2;
+}
+
+h1, h2 {
+    font-family: var(--font-display);
+}
+
+h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    color: var(--color-navy);
+}
+
+h2 span {
+    color: var(--color-emerald);
+}
+
+/* BUTTONS */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 25px;
+    border-radius: 5px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    transition: 0.25s ease;
+}
+
+.btn-primary {
+    background: var(--color-emerald);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: var(--color-navy);
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    border: 1px solid var(--color-navy);
+    color: var(--color-navy);
+}
+
+.btn-outline:hover {
+    background: var(--color-navy);
+    color: white;
+}
+
+.btn-light {
+    background: var(--color-cream);
+    color: var(--color-navy);
+}
+
+.text-link {
+    display: inline-block;
+    color: var(--color-emerald);
+    font-weight: 700;
+    margin-top: 20px;
+}
+
+/* NAVIGATION */
+
+.site-header {
+    background: var(--color-cream);
+    border-bottom: 1px solid var(--color-border);
+    position: relative;
+    z-index: 100;
+}
+
+.navigation {
+    min-height: 88px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.brand {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.brand-name {
+    font-family: var(--font-primary);
+    font-weight: 800;
+    font-size: 1.35rem;
+    letter-spacing: 1px;
+    color: var(--color-navy);
+}
+
+.brand-name span {
+    color: var(--color-emerald);
+}
+
+.brand-caption {
+    font-size: 0.56rem;
+    letter-spacing: 1.8px;
+    color: var(--color-gray);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links a {
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--color-emerald);
+}
+
+.nav-links .nav-contact {
+    padding: 12px 20px;
+    background: var(--color-navy);
+    color: white;
+    border-radius: 4px;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: 0;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    padding: 100px 0;
+    overflow: hidden;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 70px;
+}
+
+.hero h1 {
+    font-size: clamp(2.8rem, 5vw, 4.5rem);
+    letter-spacing: -1.5px;
+    margin-bottom: 25px;
+    max-width: 650px;
+}
+
+.hero h1 span {
+    display: block;
+    color: var(--color-emerald);
+}
+
+.hero-description {
+    max-width: 530px;
+    color: var(--color-gray);
+    font-size: 1.05rem;
+    line-height: 1.9;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.hero-note {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 35px;
+    font-size: 0.75rem;
+    color: var(--color-gray);
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    background: var(--color-emerald);
+    border-radius: 50%;
+}
+
+/* DASHBOARD VISUAL */
+
+.hero-visual {
+    position: relative;
+}
+
+.visual-card {
+    position: relative;
+    z-index: 2;
+    background: white;
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: var(--shadow-soft);
+}
+
+.visual-top,
+.visual-footer {
+    display: flex;
+    justify-content: space-between;
+    font-family: var(--font-data);
+    font-size: 0.62rem;
+    letter-spacing: 1px;
+}
+
+.visual-top {
+    padding-bottom: 25px;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.visual-indicator {
+    color: var(--color-emerald);
+}
+
+.visual-heading {
+    margin: 25px 0;
+}
+
+.visual-heading h3 {
+    font-size: 1.2rem;
+}
+
+.visual-heading p {
+    color: var(--color-gray);
+    font-size: 0.8rem;
+    margin-top: 5px;
+}
+
+.visual-metrics {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.metric {
+    padding: 18px;
+    background: var(--color-cream);
+    border-radius: 6px;
+}
+
+.metric span,
+.metric strong {
+    display: block;
+}
+
+.metric span {
+    font-size: 0.75rem;
+    color: var(--color-gray);
+}
+
+.metric strong {
+    font-family: var(--font-data);
+    font-size: 1.5rem;
+    margin-top: 8px;
+    color: var(--color-navy);
+}
+
+.chart {
+    height: 180px;
+    margin: 30px 0;
+    border-bottom: 1px solid var(--color-border);
+    display: flex;
+    align-items: end;
+    padding: 0 15px;
+}
+
+.chart-bars {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 12px;
+}
+
+.chart-bars span {
+    flex: 1;
+    background: var(--color-emerald);
+    border-radius: 3px 3px 0 0;
+}
+
+.chart-bars span:nth-child(even) {
+    background: var(--color-sage);
+}
+
+.visual-footer {
+    color: var(--color-gray);
+}
+
+.visual-decoration {
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    background: var(--color-sage);
+    opacity: 0.35;
+    border-radius: 50%;
+    top: -50px;
+    right: -40px;
+}
+
+/* INTRODUCTION */
+
+.intro-section {
+    background: white;
+}
+
+.intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.intro-grid p {
+    color: var(--color-gray);
+    line-height: 1.9;
+}
+
+/* SERVICES */
+
+.services-section {
+    background: var(--color-cream);
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 30px;
+    margin-bottom: 45px;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    padding: 35px;
+    background: white;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    transition: 0.25s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-soft);
+    border-color: var(--color-sage);
+}
+
+.service-number {
+    font-family: var(--font-data);
+    color: var(--color-gold);
+    font-weight: 700;
+}
+
+.service-card h3 {
+    margin: 25px 0 15px;
+    font-size: 1.3rem;
+}
+
+.service-card p {
+    color: var(--color-gray);
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+.service-card a {
+    display: inline-block;
+    margin-top: 25px;
+    color: var(--color-emerald);
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+/* CTA */
+
+.cta-section {
+    padding: 100px 0;
+    background: var(--color-navy);
+    text-align: center;
+}
+
+.cta-content h2 {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    color: white;
+}
+
+.cta-content .eyebrow {
+    color: var(--color-sage);
+}
+
+/* FOOTER */
+
+.site-footer {
+    padding-top: 65px;
+    background: white;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    padding-bottom: 50px;
+}
+
+.footer-content p {
+    color: var(--color-gray);
+    font-size: 0.85rem;
+    margin-top: 15px;
+}
+
+.footer-links {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.footer-links a {
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.footer-bottom {
+    border-top: 1px solid var(--color-border);
+    padding: 25px 0;
+    color: var(--color-gray);
+    font-size: 0.75rem;
+}
+
+/* SERVICE CATALOG */
+
+.service-category {
+    color: var(--color-emerald);
+    font-family: var(--font-data);
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 15px;
+}
+
+.service-price {
+    margin-top: 22px;
+    padding-top: 15px;
+    border-top: 1px solid var(--color-border);
+    color: var(--color-navy);
+    font-family: var(--font-data);
+    font-size: 0.9rem;
+    font-weight: 700;
+}
