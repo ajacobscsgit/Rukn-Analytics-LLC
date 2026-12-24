@@ -136,3 +136,73 @@
     }
 
 }
+
+/* SERVICES PAGE RESPONSIVENESS */
+
+@media (max-width: 900px) {
+
+    .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .services-hero h1 {
+        font-size: 2.7rem;
+    }
+
+    .category-links {
+        gap: 18px;
+    }
+
+    .process-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .catalog-category {
+        margin-bottom: 60px;
+    }
+
+}
+
+/* CLIENT INTAKE RESPONSIVENESS */
+
+@media (max-width: 900px) {
+
+    .intake-layout {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .intake-sidebar {
+        position: static;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .intake-hero {
+        padding: 65px 0;
+    }
+
+    .intake-section {
+        padding: 50px 0;
+    }
+
+    .intake-form-container {
+        padding: 22px;
+    }
+
+    .form-grid,
+    .service-options {
+        grid-template-columns: 1fr;
+    }
+
+    .form-section h2 {
+        font-size: 1.5rem;
+    }
+
+}
